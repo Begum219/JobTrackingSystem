@@ -1,0 +1,108 @@
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---- IDE / Editor ----
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.iml
+
+# ---- Build output ----
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]uild/
+[Bb]in[Ww]ork/
+artifacts/
+
+# ---- .NET / NuGet ----
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+project.assets.json
+.nuget/
+.dotnet-tools/
+
+# ---- Logs / Diagnostics ----
+*.log
+logs/
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# ---- Coverage reports ----
+coverage/
+coverage*/
+*.lcov
+coverage.info
+
+# ---- Temporary / Cache ----
+*.tmp
+*.temp
+*.cache
+*.bak
+*.swp
+*.swu
+
+# ---- IIS / Web ----
+_IISExpress/
+
+# ---- Source control bindings ----
+*.vspscc
+*.vssscc
+
+# ---- Code generation ----
+*.g.cs
+*.generated.cs
+
+# ---- Razor / Static web assets caches ----
+obj/**/rjsm*.cache.json
+obj/**/staticwebassets*
+
+# ---- Entity Framework Core ----
+# (Keep Migrations/ tracked; do not ignore it.)
+
+# ---- Config / Secrets ----
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+Properties/launchSettings.json
+
+# ---- Databases ----
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# ---- Certificates / Keys ----
+*.pfx
+*.p12
+*.key
+*.cer
+*.crt
+*.pem
+
+# ---- Frontend (if present) ----
+node_modules/
+dist/
+build/

@@ -1,0 +1,6 @@
+@JobTrackingSystem_HostAddress = http://localhost:5120
+
+GET {{JobTrackingSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
